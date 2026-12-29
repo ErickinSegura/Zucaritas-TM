@@ -54,7 +54,7 @@ dotnet run --project Web/AWAQPagina/AWAQPagina
 
 ## <img src=".github/readme/icono-suricata.svg" alt="" width="30" align="top"> Equipo
 
-Zucaritas: [Erick Segura Sánchez](https://github.com/ErickinSegura), Saúl Emilio Delgado Garza, Adolfo Humberto González González, Santiago Miguel Lozano Cedillo y Hervey Navarro Olazarán.
+Zucaritas: [Erick Segura Sánchez](https://github.com/ErickinSegura), [Saúl Emilio Delgado Garza](https://github.com/Saul0Delgado), [Adolfo Humberto González González](https://github.com/AdolfoGzz) y [Hervey Navarro Olazarán](https://github.com/herveynavarro04).
 
 <p>
 <picture>
