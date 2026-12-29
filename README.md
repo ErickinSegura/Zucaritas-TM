@@ -26,7 +26,7 @@ Hay seis tipos de muestreo, cada uno con su propia escena:
 
 | <img src=".github/readme/icono-aves.svg" alt="" width="56"> | <img src=".github/readme/icono-insectos.svg" alt="" width="56"> | <img src=".github/readme/icono-mamiferos.svg" alt="" width="56"> | <img src=".github/readme/icono-reptiles.svg" alt="" width="56"> | <img src=".github/readme/icono-vegetacion.svg" alt="" width="56"> | <img src=".github/readme/icono-rastros.svg" alt="" width="56"> |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| Aves | Insectos | Mamíferos | Reptiles | Vegetación | Rastros |
+| &nbsp;&nbsp;&nbsp;Aves&nbsp;&nbsp;&nbsp; | Insectos | Mamíferos | Reptiles | Vegetación | Rastros |
 
 - **Tutorial y enciclopedia:** enseñan cómo jugar y reúnen información de las especies.
 - **Progreso guardado:** cada registro y puntaje se envía a la API con la cuenta del jugador.
